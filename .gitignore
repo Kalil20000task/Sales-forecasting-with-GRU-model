@@ -1,0 +1,11 @@
+# Kaggle competition data is not redistributable - download it yourself (see README)
+data/
+# training outputs (large); the key results are copied to results/ and docs/figures/
+outputs*/
+timing/
+*.pt
+*.csv.gz
+__pycache__/
+.ipynb_checkpoints/
+.idea/
+.venv/
